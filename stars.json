@@ -7,37 +7,37 @@
   },
   {
     "full_name": "avante-corp/avante.nvim",
-    "stargazers_count": 18230,
-    "open_issues_count": 52,
+    "stargazers_count": 18226,
+    "open_issues_count": 53,
     "forks_count": 891
   },
   {
     "full_name": "vitejs/vite",
-    "stargazers_count": 85117,
-    "open_issues_count": 897,
-    "forks_count": 9355
+    "stargazers_count": 85204,
+    "open_issues_count": 907,
+    "forks_count": 9358
   },
   {
     "full_name": "nikitabobko/AeroSpace",
-    "stargazers_count": 24228,
-    "open_issues_count": 285,
-    "forks_count": 900
+    "stargazers_count": 24244,
+    "open_issues_count": 288,
+    "forks_count": 904
   },
   {
     "full_name": "joshmedeski/sesh",
-    "stargazers_count": 2968,
-    "open_issues_count": 35,
-    "forks_count": 145
+    "stargazers_count": 2970,
+    "open_issues_count": 34,
+    "forks_count": 144
   },
   {
     "full_name": "CopilotC-Nvim/CopilotChat.nvim",
     "stargazers_count": 3643,
-    "open_issues_count": 29,
-    "forks_count": 176
+    "open_issues_count": 30,
+    "forks_count": 177
   },
   {
     "full_name": "christoomey/vim-tmux-navigator",
-    "stargazers_count": 6326,
+    "stargazers_count": 6327,
     "open_issues_count": 92,
     "forks_count": 367
   },
@@ -49,14 +49,14 @@
   },
   {
     "full_name": "1amSimp1e/dots",
-    "stargazers_count": 1757,
+    "stargazers_count": 1758,
     "open_issues_count": 5,
     "forks_count": 82
   },
   {
     "full_name": "withastro/astro",
-    "stargazers_count": 64986,
-    "open_issues_count": 171,
-    "forks_count": 4018
+    "stargazers_count": 65132,
+    "open_issues_count": 182,
+    "forks_count": 4031
   }
 ]
